@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project: data, training outputs and weights
+data/
+datasets/
+runs/
+*.pt
+*.onnx
+*.engine
+*.tif
+*.tiff
+*.zip
