@@ -1,0 +1,11 @@
+# Python 3.11
+# Спершу встановіть PyTorch під свою систему і GPU: https://pytorch.org/get-started/locally/
+# Потім: pip install -r requirements.txt
+ultralytics==8.4.51
+opencv-python
+numpy
+pandas
+matplotlib
+pyyaml
+tqdm
+ipykernel
